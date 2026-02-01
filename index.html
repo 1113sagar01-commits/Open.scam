@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Will you be my Valentine?</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffe6eb;
+      font-family: Arial;
+    }
+    .box {
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #no {
+      position: absolute;
+    }
+    img {
+      width: 250px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box" id="main">
+  <h2>Will you be my Valentine? 💖</h2>
+  <button onclick="yes()">Yes</button>
+  <button id="no" onmouseover="move()">No</button>
+</div>
+
+<script>
+function move() {
+  document.getElementById("no").style.left =
+    Math.random() * 80 + "vw";
+  document.getElementById("no").style.top =
+    Math.random() * 80 + "vh";
+}
+
+function yes() {
+  document.getElementById("main").innerHTML =
+  '<img src="cat.jpg"><h2>I Love You ❤️</h2>';
+}
+</script>
+
+</body>
+</html>
